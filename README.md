@@ -5,7 +5,7 @@ My daily Python practice as I learn programming from scratch.
 ## About Me
 - IT Student (2 years completed)
 - Learning Full Stack + Cloud + AI
-- Started: July 2026
+- Started: June 2026
 - Location: Pakistan
 
 ## Progress
